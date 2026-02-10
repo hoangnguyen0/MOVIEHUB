@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Discovery App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">MOVIE<span>HUB</span></div>
+        <button id="theme-toggle">Thế giới Tối</button>
+    </header>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="filter-group">
+                <h3>Tìm kiếm</h3>
+                <input type="text" id="search-input" placeholder="Nhập tên phim...">
+            </div>
+            <div class="filter-group">
+                <h3>Thể loại</h3>
+                <div id="genre-filters">
+                    </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div id="movie-grid" class="movie-grid">
+                </div>
+        </main>
+    </div>
+
+    <div id="movie-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <div class="project-card" style="grid-column: 1 / -1; text-align: center;">
+  <h3>Bài 30: Kết quả (IMG_2589)</h3>
+  <p>Ảnh chụp kết quả bài tập 30 đã hoàn thành</p>
+  <img src="IMG_2589.jpg" alt="Kết quả Bài 30" style="max-width: 100%; border-radius: 12px; box-shadow: 0 8px 25px rgba(0,0,0,0.2);">
+</div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
